@@ -4,7 +4,9 @@ import { COMPANY, ED6E_EXPANSION, ED6E_STAGES } from '@ori6in/shared';
 import { HOME } from '../../lib/media';
 import { useLead } from '../leads/LeadContext';
 import { goldSixNodes, Kicker } from './GoldSix';
+import { PartnersSection } from './PartnersSection';
 import { ReviewsGallery } from './ReviewsGallery';
+import { WebinarsSection } from './WebinarsSection';
 
 export function PublicHome() {
   const { openLead } = useLead();
@@ -135,6 +137,10 @@ export function PublicHome() {
           </article>
         </div>
       </section>
+
+      <WebinarsSection />
+
+      <PartnersSection compact />
 
       <ReviewsGallery />
 
