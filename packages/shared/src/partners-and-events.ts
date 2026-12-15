@@ -55,14 +55,14 @@ export const PARTNERS: PartnerItem[] = [
   { id: 'yes', name: 'YES BANK', category: 'banking', url: 'https://www.yesbank.in', domain: 'yesbank.in' , logo: '/partners/yes.png' },
   { id: 'credila', name: 'Credila Financial Services Limited', category: 'banking', url: 'https://www.credila.com', domain: 'credila.com' , logo: '/partners/credila.png' },
   { id: 'avanse', name: 'Avanse Financial Services Limited', category: 'banking', url: 'https://www.avanse.com', domain: 'avanse.com' , logo: '/partners/avanse.png' },
-  { id: 'incred', name: 'InCred Finance', category: 'banking', url: 'https://www.incred.com', domain: 'incred.com' },
+  { id: 'incred', name: 'InCred Finance', category: 'banking', url: 'https://www.incred.com', domain: 'incred.com', logo: '/partners/incred.svg' },
   { id: 'auxilo', name: 'Auxilo Finserve Pvt. Ltd.', category: 'banking', url: 'https://www.auxilo.com', domain: 'auxilo.com' , logo: '/partners/auxilo.png' },
   { id: 'tata-capital', name: 'Tata Capital', category: 'banking', url: 'https://www.tatacapital.com', domain: 'tatacapital.com' , logo: '/partners/tata-capital.png' },
   { id: 'mpower', name: 'MPOWER Financing', category: 'banking', url: 'https://www.mpowerfinancing.com', domain: 'mpowerfinancing.com' , logo: '/partners/mpower.png' },
   { id: 'prodigy', name: 'Prodigy Finance', category: 'banking', url: 'https://prodigyfinance.com', domain: 'prodigyfinance.com' , logo: '/partners/prodigy.png' },
   { id: 'poonawalla', name: 'Poonawalla Fincorp', category: 'banking', url: 'https://poonawallafincorp.com', domain: 'poonawallafincorp.com' , logo: '/partners/poonawalla.png' },
   { id: 'edgro', name: 'Edgro Finance', category: 'banking', url: 'https://www.edgrofin.com/', domain: 'edgrofin.com', logo: '/partners/edgro.png' },
-  { id: 'cashkaro', name: 'CashKaro', category: 'banking', url: 'https://cashkaro.com', domain: 'cashkaro.com' , logo: '/partners/cashkaro.png' },
+  { id: 'cashkaro', name: 'CashKaro', category: 'banking', url: 'https://cashkaro.com', domain: 'cashkaro.com', logo: '/partners/cashkaro.svg' },
 
   // International Student Accommodation Partners
   { id: 'casita', name: 'Casita', category: 'accommodation', url: 'https://www.casita.com', domain: 'casita.com' , logo: '/partners/casita.png' },
